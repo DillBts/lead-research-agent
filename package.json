@@ -1,0 +1,17 @@
+{
+  "name": "lead-research-agent",
+  "version": "1.0.0",
+  "description": "AI agent that autonomously researches companies and generates personalized outreach messages",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "keywords": ["ai", "agent", "openai", "automation", "lead-research"],
+  "author": "Btsalayl Dill",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "googleapis": "^173.0.0",
+    "openai": "^6.42.0"
+  }
+}
